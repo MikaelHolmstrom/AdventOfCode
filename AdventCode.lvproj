@@ -68,6 +68,10 @@
 			<Item Name="2025" Type="Folder">
 				<Item Name="2025_1.lvclass" Type="LVClass" URL="../PuzzleClasses/2025_1_class/2025_1.lvclass"/>
 				<Item Name="2025_2.lvclass" Type="LVClass" URL="../PuzzleClasses/2025_2_class/2025_2.lvclass"/>
+				<Item Name="2025_3.lvclass" Type="LVClass" URL="../PuzzleClasses/2025_3_class/2025_3.lvclass"/>
+				<Item Name="2025_4.lvclass" Type="LVClass" URL="../PuzzleClasses/2025_4_class/2025_4.lvclass"/>
+				<Item Name="2025_8.lvclass" Type="LVClass" URL="../PuzzleClasses/2025_8_class/2025_8.lvclass"/>
+				<Item Name="2025_11.lvclass" Type="LVClass" URL="../PuzzleClasses/2025_11_class/2025_11.lvclass"/>
 			</Item>
 		</Item>
 		<Item Name="Common" Type="Folder" URL="../Common">
